@@ -10,6 +10,9 @@ import { getPetitionCount } from "@/services/petition.service";
 import Link from 'next/link';
 // import TopicCard from "./_components/TopicCard";
 
+// Prevent prerendering - this page requires database connection
+export const dynamic = 'force-dynamic';
+
 const NOTES_DATA = [
   { date: "December 19, 2025", quote: "Save the Sierra Madre—hindi lang ’to bundok, ito yung shield natin laban sa bagyo, and once we lose it, wala nang reset button.", author: "Anonymous" },
   { date: "December 19, 2025", quote: "Save the Sierra Madre—hindi lang ’to bundok, ito yung shield natin laban sa bagyo, and once we lose it, wala nang reset button.", author: "Anonymous" },
